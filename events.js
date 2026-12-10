@@ -340,7 +340,7 @@ window.EVENTS = [
     startTime:'19:30',
     dateLabel:'Sat 13 Mar 2027 · 19:30', location:'Shoonya Theatre, Gent',
     style:'bollywood',
-    image:'images/sangam.jpg',
+    image:'images/sangam-show.jpg',   // premiere photo, (c) Stijn Dejonckheere
     url:'https://performances.shoonyadance.com/sangam/',
     cta:'Tickets',
   },
