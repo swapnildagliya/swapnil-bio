@@ -55,7 +55,7 @@
 <link rel="stylesheet" href="styles/mobile-hub.css">
 <style>
   :root{
-    /* @swapkebolly is act-coded (D-096). This page is the Live/Hello
+    /* @swapnil.dance is act-coded (D-096). This page is the Live/Hello
        act, so its colour is cobalt. The system [data-brand="swapnil"]
        themer also sets --vibrant via colors_and_type.css; this :root
        override keeps the inline CSS consistent for places not using the
@@ -284,11 +284,11 @@
   <div class="share-modal__card">
     <button type="button" class="share-modal__close" id="share-close" aria-label="Close">&times;</button>
     <div class="share-modal__title">Share</div>
-    <img class="share-modal__qr" src="qr-swapkebolly.png" alt="QR code linking to this page" width="180" height="180" decoding="async">
+    <img class="share-modal__qr" src="qr-swapnil-dance.png" alt="QR code linking to this page" width="180" height="180" decoding="async">
     <div class="share-modal__url">links.swapnil.dance</div>
     <div class="share-modal__actions">
       <button type="button" class="share-pill" id="share-copy">Copy link</button>
-      <a class="share-pill share-pill--ghost" href="qr-swapkebolly.png" download="swapnil-link-qr.png">Download QR</a>
+      <a class="share-pill share-pill--ghost" href="qr-swapnil-dance.png" download="swapnil-link-qr.png">Download QR</a>
       <button type="button" class="share-pill share-pill--ghost" id="share-native" hidden>Share via…</button>
     </div>
   </div>
@@ -747,7 +747,7 @@ const EVENTS = [
     return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   }
 
-  /* ─── UI strings. @swapkebolly is English-led (D-019) — this page is
+  /* ─── UI strings. @swapnil.dance is English-led (D-019) — this page is
         intentionally EN-only; the NL/bilingual treatment belongs to the
         Shoonya link-in-bio port, not this one. Event titles/eyebrows/dates
         are authored data and are never templated here. ─── */
